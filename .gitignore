@@ -1,0 +1,65 @@
+# ---- System Files ----
+.DS_Store
+
+# ---- IDE / Editor Files ----
+.vscode/
+.idea/
+*.iml
+
+# ---- Build Output ----
+target/
+## note: keep `target/` ignored. Do not add exceptions which may allow build artifacts into the repo.
+
+# ---- Maven Specific ----
+# Generated/packaging files
+dependency-reduced-pom.xml
+.settings/
+.classpath
+.project
+
+# Maven wrapper: commit the wrapper scripts and jar so CI/builds are reproducible.
+# Do NOT ignore `mvnw`, `mvnw.cmd` or the `.mvn/wrapper/maven-wrapper.jar` file in the repository.
+
+# ---- Logs ----
+*.log
+*.out
+
+# ---- Reports and Analysis Tools ----
+checkstyle-result.xml
+checkstyle-cachefile
+pmd.xml
+spotbugsXml.xml
+pmd/
+site/
+surefire-reports/
+apidocs/
+javadoc-bundle-options/
+maven-status/
+maven-archiver/
+
+# ---- Temporary and Generated Files ----
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# ---- JARs / Compiled Artifacts ----
+*.jar
+*.war
+*.ear
+*.class
+
+# ---- Flink / Runtime Data ----
+flink-checkpoints/
+flink-savepoints/
+flink-ha/
+
+# ---- OS-specific Trash ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ---- Optional (if using IntelliJ or Eclipse) ----
+*.iws
+.metadata/
+bin/
